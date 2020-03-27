@@ -27,5 +27,5 @@ Now you are ready to add new Community Programs using the Community Programs tab
 
 ## Set-up for the page
 1. Go the Pages in your admin area
-2. Create a new page with the slug "workshop". **This is very important because we have dependencies with this name.**
+2. Create a new page with the slug "community". **This is very important because we have dependencies with this name.**
 4. Add your title and your content.
