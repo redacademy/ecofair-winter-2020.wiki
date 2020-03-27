@@ -13,4 +13,9 @@ It's important to notice that the 2 images are **required**.
 1. Add the "Workshops" plug-in in to your plug-ins folders
 2. Go to your site Admin area, and activate the plug-in
 3. Go to your "Custom Field" and create a group called "Workshops"
-4. A single "Workshop" consist in title, description, 2 images (tittle image and secondary image) and owner. It's important to notice that the 2 images are **required**. 
+4. Set the Location rules to "Post Type is equal to Workshops" 
+5. Add "Title Image" as a field type image, and change the Return Format to "Image URL"
+6. Add "Secondary Image" as a field type image, and change the return format to "Image URL"
+7. Add "Owner" as field type text
+
+Now you are ready to add new Workshops using the Workshop tab in your admin area!
