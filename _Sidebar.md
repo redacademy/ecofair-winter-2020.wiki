@@ -7,6 +7,7 @@
 
 **Pages**
 * [Donate](https://github.com/redacademy/ecofair-winter-2020/wiki/Donate)
+* [Volunteer](https://github.com/redacademy/ecofair-winter-2020/wiki/Volunteer)
 
 **Widgets and Menus**
 * [Top Menu](https://github.com/redacademy/ecofair-winter-2020/wiki/Top-Menu)
