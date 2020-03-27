@@ -14,3 +14,9 @@ We also used the following third party plug ins:
 * Advanced Custom Field Pro
 * Contact Form 7
 (This third party plug ins are needed so the website can work properly)
+
+JS and CSS third party:
+* Font Awesome
+* Flickity
+* Hamburguers
+
