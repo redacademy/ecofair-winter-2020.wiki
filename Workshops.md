@@ -20,10 +20,9 @@ It's important to notice that the 2 images are **required**.
 6. Add "Secondary Image" as a field type image, and change the return format to "Image URL"
 7. Add "Owner" as field type text
 
-Now you are ready to add new Workshops using the Workshop tab in your admin area!
+Now you are ready to add new Workshops using the Workshop tab in your admin area
 
 ## Set-up for the page
 1. Go the Pages in your admin area
-2. Create a page with the title "Workshop"
-3. Set the slug of the page to "workshop". **This is very important because we have dependencies with this name.**
-4. Add your content in the page
+2. Create a new page with the slug "workshop". **This is very important because we have dependencies with this name.**
+4. Add your title and your content.
