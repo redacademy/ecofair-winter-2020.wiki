@@ -28,7 +28,7 @@
 1. Go the Pages in your admin area
 2. Create a new page with the slug "volunteer". **This is very important because we have dependencies with this name.**
 4. Add your title and your content.
-5. Add the Contact Form 7 code after your content.
+5. Add the Contact Form 7 code, after your content.
 
 ## Set-up the success page
 In out form the user redirected for a success page when they successfully send a volunteer application.  That's why we need to create this page too.
