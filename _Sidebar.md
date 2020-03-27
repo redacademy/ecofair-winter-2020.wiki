@@ -2,5 +2,5 @@
 * [EcoFair Docs](https://github.com/redacademy/ecofair-winter-2020/wiki/EcoFair-Docs)
 
 **Custom Posts**
-* [Workshops](#)
-* [Community Programs](#)
+* [Workshops](https://github.com/redacademy/ecofair-winter-2020/wiki/Workshops)
+* [Community Programs](https://github.com/redacademy/ecofair-winter-2020/wiki/Community)
