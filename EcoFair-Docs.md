@@ -1,4 +1,4 @@
-This is a documentation of the EcoFair theme we built.
+This is a documentation of the EcoFair theme built by Daniel Andrade, Hillary McLean and Sofonias Yohanes .
 
 It contains the basic instructions to migrate and manage the theme.
 
@@ -13,7 +13,7 @@ Our theme consist in the following plug-ins:
 We also used the following third party plug ins:
 * Advanced Custom Field Pro
 * Contact Form 7
-(This third party plug ins are needed so the website can work properly)
+(These third party plugins are required so the website can function as it is intended to)
 
 JS and CSS third party:
 * Font Awesome
