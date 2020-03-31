@@ -5,7 +5,7 @@
 
 ## Event Mission Statement Section
 * The heading, "Our Mission" and the mission statement, are hard-coded and cannot be changed in WordPress Admin. 
-* Its body text can be changed using the custom fields on the front-page. This is so you can change the year easily. You will notice that each paragraph is wrapped in paragraph tags (<p>) and they do not appear on the live site but do create paragraphs instead of one block of code. 
+* Its body text can be changed using the custom fields on the front-page. This is so you can change the year easily. You will notice that each paragraph is wrapped in paragraph tags `<p></p>`and they do not appear on the live site but do create paragraphs instead of one block of code. 
 
 ## Event Features Section
 * The images and design elements in this section are hard-coded and cannot be changed in WordPress Admin.
