@@ -19,6 +19,6 @@
 * You can change the title of the section using the "Sponsor Section Title" in the custom field on the Front-Page. 
 * To add/delete sponsors (or speakers) you will have to do so using the "Sponsors" tab in WordPress Admin. It is very important that you upload logos here that are 752px × 752px. The design team created these logo assets by layering the logo on top of a white box that is 752 × 752px. If you can do that, the design of this section will not change. If you do not do that, the design will change. 
 
-## Brought to you by 
+## Brought to you by Section
 * You can add more logos to this section if you like or delete it completely using the custom fields in the Front Page. 
 
