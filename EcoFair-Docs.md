@@ -10,10 +10,9 @@ Our theme consist in the following plug-ins:
 * Social Info Widget
 * Workshops
 
-We also used the following third party plug ins:
+We also used the following third party plugins (These third party plugins are required so the website can function as it is intended to):
 * Advanced Custom Field Pro
 * Contact Form 7
-(These third party plugins are required so the website can function as it is intended to)
 
 JS and CSS third party:
 * Font Awesome
